@@ -77,9 +77,19 @@ The aim of the study is to gain insight of Uber trip dataset for storytelling an
 
 The objectives of the study are to:
 
-1. research and review existing literature on data analysis, predictive modelling, and optimisation techniques used in the transportation and ride-hailing industries 2. explore and preprocess the Uber trip dataset to ensure data quality for accurate analysis.
+1. research and review existing literature on data analysis, predictive modelling, and optimisation techniques used in the transportation and ride-hailing industries
 
-3. conduct exploratory data analysis (EDA) to uncover temporal and geographic patterns in Uber’s operations 4. develop predictive models, such as time series forecasting, to identify future demand trends and patterns 5. implement optimisation techniques such as clustering and linear programming, to improve driver allocation and minimise operational inefficiency 6. build an advanced interactive dashboard using Microsoft Power BI and Python for storytelling and decision support 7. provide actionable recommendations for Uber’s decision-makers, supported by quantitative analysis and predictive insights
+2. explore and preprocess the Uber trip dataset to ensure data quality for accurate analysis.
+
+3. conduct exploratory data analysis (EDA) to uncover temporal and geographic patterns in Uber’s operations
+
+4. develop predictive models, such as time series forecasting, to identify future demand trends and patterns
+
+5. implement optimisation techniques such as clustering and linear programming, to improve driver allocation and minimise operational inefficiency
+
+6. build an advanced interactive dashboard using Microsoft Power BI and Python for storytelling and decision support
+
+7. provide actionable recommendations for Uber’s decision-makers, supported by quantitative analysis and predictive insights
 
 ### 1.5 Significance of the Study
 
@@ -206,7 +216,11 @@ I have chosen to adopt the Agile methodology because it supports continuous feed
 
 I will break the project down into three development phases, each consisting of several tasks to be completed during sprints:
 
-1. Data Collection and Preprocessing 2. Data Analysis, Machine Learning Modelling, and Evaluation 3. Dashboard Development, Documentation, and Final Reporting
+1. Data Collection and Preprocessing
+
+2. Data Analysis, Machine Learning Modelling, and Evaluation
+
+3. Dashboard Development, Documentation, and Final Reporting
 
 To check progress and manage time efficiently, I will create and follow a Gantt chart that highlights key deliverables and deadlines.
 
