@@ -1,6 +1,6 @@
 # Uber trips in New York City: analysis and visualisation
 
-By Chuba Aniwetalu Ogugua. Final-year project for a BSc (Hons) in Computing for Business, University of East London, submitted in May 2025.
+By Chuba Aniwetalu Ogugua. [Read my dissertation](DISSERTATION.md). Final-year project for a BSc (Hons) in Computing for Business, University of East London, submitted in May 2025.
 
 I analysed 4,534,327 Uber pickups from April to September 2014, and daily trips and active vehicles for six bases from January to February 2015.
 
@@ -17,6 +17,7 @@ I analysed 4,534,327 Uber pickups from April to September 2014, and daily trips 
 
 | File | What it is |
 |---|---|
+| `DISSERTATION.md` | My final-year report, written out in full, with figures. The results match the notebook |
 | `uber_analysis.ipynb` | Cleaning, charts, clustering, four prediction models and checks of the results (Python, Google Colab) |
 | `pickup_map.R` | Map of pickups by base (R) |
 | `uber_dashboard_corrected.pbix` | Dashboard (Power BI Desktop, Windows) |
